@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr Hay Yoba TALKIBING — Mathématiques appliquées, Université de Pala</title>
+<meta name="claude:search" content="Site web personnel d'un enseignant-chercheur en mathématiques appliquées : accueil, biographie, publications, cours téléchargeables, mémoires encadrés, formations, conseil et contact. Le visiteur parcourt les pages par un menu, consulte les fiches de cours avec aperçu et peut commander un polycopié. Présentation sobre en vert profond et blanc, typographie Space Grotesk, dans l'esprit d'un site académique ou d'un portfolio de chercheur.">
+<meta name="description" content="Site du Dr Hay Yoba TALKIBING, Assistant d'Université en mathématiques appliquées à l'Université de Pala (Tchad) : publications, cours, mémoires encadrés, formations et conseil en statistique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#13211D;--ink2:#34433E;--muted:#4E5D58;--line:#E3E7E5;--tint:#F2F6F4;--chip:#E3EFEC;--chipink:#0A3F38;--accent:#0F5C52;--accentdk:#0A3F38;--ochre:#9A5410;--sand:#F2C48D;--sandbg:#FBEBD8;--sandink:#7A420C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{color:var(--accent)}a:hover{color:var(--accentdk)}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0;line-height:1.15}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:56px 0}
+.tint{background:var(--tint)}
+.dark{background:var(--ink);color:#C9D3CF}
+.eyebrow{margin:0;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ochre)}
+.lead{font-size:19px;color:var(--ink2);margin:0}
+p{margin:0}
+.stack{display:flex;flex-direction:column;gap:18px}
+.row{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.grow{flex:999 1 520px;min-width:0}
+.side{flex:1 1 320px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);text-decoration:none}
+a.card:hover{border-color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:10px;background:var(--accent);color:#fff;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;min-height:48px}
+.btn:hover{background:var(--accentdk);color:#fff}
+.btn.ghost{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.ghost:hover{background:var(--chip)}
+.btn.sand{background:var(--sand);color:var(--ink)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.chip{display:inline-block;padding:4px 11px;border-radius:999px;background:var(--chip);color:var(--chipink);font-size:13px;font-weight:600}
+.chip.pay{background:var(--sandbg);color:var(--sandink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.list{border-top:1px solid var(--line)}
+.list>div{padding:16px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
+.meta{font-size:14.5px;color:var(--muted)}
+.h2{font-size:30px;font-weight:600}
+.small{font-size:13.5px;color:var(--muted)}
+/* header */
+header.top{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo{width:40px;height:40px;border-radius:10px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk';font-weight:700}
+.brand b{font-family:'Space Grotesk';font-size:17px;font-weight:600;display:block}
+.brand span span{font-size:12.5px;color:var(--muted)}
+nav.menu{display:flex;align-items:center;gap:2px;flex-wrap:wrap}
+nav.menu a{padding:12px 12px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+nav.menu a.on{color:var(--accent);font-weight:600;border-bottom-color:var(--accent)}
+nav.menu a.cta{margin-left:6px;padding:11px 18px;border-radius:10px;background:var(--accent);color:#fff;font-weight:600;border:0}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:48px;height:48px;cursor:pointer}
+@media (max-width:980px){.burger{display:inline-flex;align-items:center;justify-content:center}nav.menu{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:8px 24px 16px}nav.menu.open{display:flex}nav.menu a.cta{margin:8px 0 0;text-align:center}}
+/* pages */
+.page{display:none}.page.on{display:block}
+.crumb{font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+.portrait{position:relative;width:360px;max-width:100%}
+.portrait:before{content:"";position:absolute;left:22px;top:22px;right:-22px;bottom:-22px;border-radius:24px;background:#D9E8E3}
+.portrait img{position:relative;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{padding:26px 6px;display:flex;flex-direction:column;gap:2px}
+.stats b{font-family:'Space Grotesk';font-size:40px;color:var(--accent)}
+.course{display:flex;gap:20px;padding:22px;border:1px solid var(--line);border-radius:16px;text-decoration:none;color:var(--ink)}
+.course:hover{border-color:var(--accent)}
+.course img{width:120px;height:170px;object-fit:cover;border-radius:6px;border:1px solid var(--line);flex-shrink:0}
+.course .t{font-family:'Space Grotesk';font-size:22px;font-weight:600}
+.plan li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline}
+.plan{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plan .n{font-family:'Space Grotesk';font-size:20px;font-weight:700;color:var(--ochre);width:26px}
+.plan .p{font-size:14px;color:var(--muted)}
+.previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.previews img{width:100%;aspect-ratio:210/297;object-fit:cover;object-position:top;border-radius:6px;border:1px solid #D5DDDA;cursor:zoom-in}
+.timeline{list-style:none;margin:0;padding:0 0 0 20px;border-left:2px solid #CFE0DA;display:flex;flex-direction:column;gap:20px}
+.timeline .y{font-family:'Space Grotesk';font-size:18px;font-weight:700;color:var(--accent)}
+.tl{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl span:first-child{width:96px;flex-shrink:0;font-size:14px;font-weight:600;color:var(--ochre)}
+.box{padding:24px;border-radius:16px;background:var(--tint);display:flex;flex-direction:column;gap:12px}
+.box.d{background:var(--ink);color:#fff}
+form label{font-size:14px;font-weight:600;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:10px;border:1px solid #C9D3CF;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+textarea{min-height:140px;resize:vertical}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.note{padding:14px 16px;border-radius:12px;background:var(--sandbg);color:var(--sandink);font-size:14.5px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:14px 20px;border-radius:12px;font-size:15px;max-width:92vw;display:none;z-index:50}
+.lightbox{position:fixed;inset:0;background:rgba(10,20,17,.85);display:none;align-items:center;justify-content:center;z-index:40;padding:24px}
+.lightbox img{max-height:92vh;width:auto;background:#fff;border-radius:6px}
+footer .wrap{padding-top:44px;padding-bottom:28px}
+footer a{color:#C9D3CF}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;margin-bottom:28px}
+footer .cols div{display:flex;flex-direction:column;gap:8px;font-size:14.5px}
+footer b{color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap" style="position:relative">
+<a class="brand" href="#accueil"><span class="logo">HYT</span><span><b>Dr Hay Yoba TALKIBING</b><span>Mathématiques appliquées · Université de Pala</span></span></a>
+<button class="burger" aria-label="Ouvrir le menu" onclick="document.querySelector('nav.menu').classList.toggle('open')"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#13211D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="menu" aria-label="Menu principal">
+<a href="#biographie" data-p="biographie">Biographie</a>
+<a href="#publications" data-p="publications">Recherche</a>
+<a href="#cours" data-p="cours">Enseignement</a>
+<a href="#memoires" data-p="memoires">Encadrement</a>
+<a href="#formations" data-p="formations">Formations</a>
+<a href="#conseil" data-p="conseil">Conseil</a>
+<a href="#contact" data-p="contact" class="cta">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<!-- ACCUEIL -->
+<section class="page" id="p-accueil">
+<div class="tint section"><div class="wrap hero">
+<div class="grow stack">
+<p class="eyebrow">Assistant d'Université en Mathématiques · Tchad</p>
+<h1>Processus stochastiques, valeurs extrêmes et statistique appliquée</h1>
+<p class="lead">Enseignant-chercheur à l'Université de Pala et membre du laboratoire LANIBIO. Retrouvez ici mes articles, mes cours de la Licence au Master, les mémoires que j'encadre, ainsi que mes formations et prestations de conseil.</p>
+<div class="btns"><a class="btn" href="#cours">Voir les cours</a><a class="btn ghost" href="#publications">Lire les articles</a></div>
+</div>
+<div class="side" style="display:flex;justify-content:center"><div class="portrait"><img src="assets/portrait.jpg" alt="Portrait du Dr Hay Yoba TALKIBING"></div></div>
+</div></div>
+<div class="section"><div class="wrap stack">
+<h2 class="h2">Par où commencer ?</h2>
+<div class="grid">
+<a class="card" href="#cours"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0F5C52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7l10-4 10 4-10 4z"/><path d="M6 9v5c0 2 3 3 6 3s6-1 6-3V9"/></svg><h3 style="font-size:21px">Je suis étudiant</h3><span class="meta">Cours, fiches de TD et corrigés, classés par niveau et par filière.</span><b style="color:var(--accent)">Accéder aux cours →</b></a>
+<a class="card" href="#publications"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0F5C52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20V10M10 20V4M15 20v-7M20 20V8"/></svg><h3 style="font-size:21px">Je suis chercheur</h3><span class="meta">Articles et thèmes de recherche : valeurs extrêmes, copules, géostatistique, épidémiologie.</span><b style="color:var(--accent)">Voir les publications →</b></a>
+<a class="card" href="#formations"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#0F5C52" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/></svg><h3 style="font-size:21px">Je représente une institution</h3><span class="meta">Formations en statistique appliquée, suivi-évaluation et accompagnement méthodologique.</span><b style="color:var(--accent)">Formations et conseil →</b></a>
+</div>
+<div class="stats" style="margin-top:20px">
+<div><b>6</b><span class="meta">articles publiés</span></div>
+<div><b>2</b><span class="meta">polycopiés en ligne</span></div>
+<div><b>6</b><span class="meta">mémoires de Master encadrés</span></div>
+<div><b>10+</b><span class="meta">années d'enseignement</span></div>
+</div>
+</div></div>
+<div class="section" style="padding-top:8px"><div class="wrap stack">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px"><h2 class="h2">Derniers cours</h2><a href="#cours" style="font-weight:600">Tous les cours →</a></div>
+<div class="grid" id="home-courses" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div>
+</div></div>
+<div class="section" style="padding-top:8px"><div class="wrap row">
+<div class="grow stack">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px"><h2 class="h2">Dernières publications</h2><a href="#publications" style="font-weight:600">Toutes les publications →</a></div>
+<div class="list" id="home-pubs"></div>
+</div>
+<div class="side box d" style="align-self:flex-start">
+<span class="eyebrow" style="color:var(--sand)">Formations</span>
+<h3 style="font-size:24px;color:#fff">Statistique appliquée pour les organisations</h3>
+<p style="color:#C9D3CF">Analyse de données avec R, collecte mobile avec ODK, suivi-évaluation (MEAL), valeurs extrêmes et risques climatiques. Sessions sur demande, en présentiel ou en ligne.</p>
+<a class="btn sand" href="#formations">Voir les formations</a>
+</div>
+</div></div>
+</section>
+
+<!-- BIOGRAPHIE -->
+<section class="page" id="p-biographie">
+<div class="tint section"><div class="wrap">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Biographie</span></nav>
+<div class="row">
+<img src="assets/portrait-bio.jpg" alt="Portrait du Dr Hay Yoba TALKIBING" style="width:300px;aspect-ratio:1/1;object-fit:cover;border-radius:20px">
+<div class="grow stack">
+<p class="eyebrow">Biographie</p>
+<h1 style="font-size:clamp(32px,4.5vw,46px)">Dr Hay Yoba TALKIBING</h1>
+<p class="lead">Assistant d'Université en mathématiques appliquées — statistique et modélisation stochastique</p>
+<p style="font-size:16.5px;line-height:1.7;color:var(--ink2)">Hay Yoba TALKIBING enseigne à l'Université de Pala (Tchad), où il dirige le Département de Droit, Sciences Économiques et Gestion. Docteur de l'Université Joseph Ki-Zerbo de Ouagadougou (2020), il travaille sur la modélisation stochastique : théorie des valeurs extrêmes, copules, géostatistique et modèles épidémiologiques. Ses articles paraissent notamment dans Afrika Statistika, l'European Journal of Pure and Applied Mathematics et l'Open Journal of Statistics.</p>
+<p style="font-size:16.5px;line-height:1.7;color:var(--ink2)">Depuis plus de dix ans, il enseigne les probabilités, la statistique, l'économétrie et l'optimisation, de la Licence au Master, au Tchad et au Burkina Faso. Il encadre des mémoires de Master en ingénierie statistique de l'environnement et en didactique des mathématiques, et accompagne des organisations en suivi-évaluation et en analyse de données.</p>
+<div class="btns"><a class="btn ghost" href="#contact">Me contacter</a></div>
+</div>
+</div>
+</div></div>
+<div class="section"><div class="wrap stack">
+<h2 class="h2">Fonctions actuelles</h2>
+<div class="grid">
+<div class="card"><span class="small" style="color:var(--ochre);font-weight:600">Depuis nov. 2026</span><b style="font-size:17px">Chef de Département</b><span class="meta">Droit, Sciences Économiques et Gestion · Université de Pala</span></div>
+<div class="card"><span class="small" style="color:var(--ochre);font-weight:600">Depuis oct. 2024</span><b style="font-size:17px">Enseignant-chercheur</b><span class="meta">Faculté des Sciences Techniques et Technologiques · Université de Pala · laboratoire LANIBIO</span></div>
+<div class="card"><span class="small" style="color:var(--ochre);font-weight:600">Depuis 2024–2025</span><b style="font-size:17px">Chargé de cours associé</b><span class="meta">UCAC, campus de Moundou · Université Adam Barka d'Abéché</span></div>
+<div class="card"><span class="small" style="color:var(--ochre);font-weight:600">Depuis 2018</span><b style="font-size:17px">Enseignant en ligne (Master)</b><span class="meta">Université Aube Nouvelle, Ouagadougou · optimisation, systèmes dynamiques</span></div>
+</div>
+<h2 class="h2" style="margin-top:24px">Domaines de recherche</h2>
+<div class="chips"><span class="chip" style="font-size:15px;padding:8px 15px">Théorie des valeurs extrêmes</span><span class="chip" style="font-size:15px;padding:8px 15px">Modélisation stochastique</span><span class="chip" style="font-size:15px;padding:8px 15px">Théorie des copules</span><span class="chip" style="font-size:15px;padding:8px 15px">Géostatistique</span><span class="chip" style="font-size:15px;padding:8px 15px">Épidémiologie mathématique</span><span class="chip" style="font-size:15px;padding:8px 15px">Gestion des risques</span><span class="chip" style="font-size:15px;padding:8px 15px">Suivi-évaluation (MEAL)</span></div>
+</div></div>
+<div class="section" style="padding-top:0"><div class="wrap row">
+<div class="grow stack" style="flex-basis:440px">
+<h2 class="h2">Formation</h2>
+<ol class="timeline">
+<li class="stack" style="gap:4px"><span class="y">2020</span><b>Doctorat en sciences et techniques</b><span class="meta">Université Joseph Ki-Zerbo, Ouagadougou · Statistique et modélisation stochastique. Thèse : <em>Approches stochastiques dans l'épidémiologie des maladies infectieuses émergentes</em></span></li>
+<li class="stack" style="gap:4px"><span class="y">2015</span><b>Master en sciences et techniques</b><span class="meta">Université Joseph Ki-Zerbo · Statistique et simulation stochastique. Mémoire : <em>Processus stochastique max-stable dans la modélisation en épidémiologie</em></span></li>
+<li class="stack" style="gap:4px"><span class="y">2013</span><b>Licence en mathématiques</b><span class="meta">Université Adam Barka, Abéché</span></li>
+<li class="stack" style="gap:4px"><span class="y">2008</span><b>Baccalauréat série C</b><span class="meta">Lycée Ahmed Mangué, Sarh</span></li>
+</ol>
+</div>
+<div class="grow stack" style="flex-basis:440px">
+<h2 class="h2">Parcours d'enseignement</h2>
+<div style="border-top:1px solid var(--line)">
+<div class="tl"><span>2016–2024</span><span><b>IUFIC, Ouagadougou</b> · Master ISE : valeurs extrêmes, processus stochastiques</span></div>
+<div class="tl"><span>2020–2023</span><span><b>Université Joseph Ki-Zerbo</b> · Master : modèles linéaires et linéaires généralisés</span></div>
+<div class="tl"><span>2018–2022</span><span><b>Université Nazi Boni</b> · Master marketing : analyse des données</span></div>
+<div class="tl"><span>2019–2024</span><span><b>Université de l'Unité Africaine</b> · mathématiques, probabilités, statistique (SEG, gestion)</span></div>
+<div class="tl"><span>2019–2024</span><span><b>Institut Supérieur de Technologies</b> · statistique descriptive, géostatistique</span></div>
+<div class="tl"><span>2016–2024</span><span><b>Université Thomas Sankara</b> · TD de mathématiques et statistique, L2 SEG</span></div>
+<div class="tl"><span>2016–2018</span><span><b>Institut de Finances et de Management</b> · directeur des études ; économétrie, analyse des données</span></div>
+</div>
+</div>
+</div></div>
+<div class="tint section"><div class="wrap row">
+<div class="grow stack">
+<h2 class="h2">Certifications</h2>
+<div class="grid" style="gap:14px 28px">
+<div><b>MEAL DPro</b><div class="small">Humanitarian Leadership Academy, Humentum, CRS · 2023</div></div>
+<div><b>MEAL dans les situations d'urgence</b><div class="small">Humanitarian Leadership Academy · 2023</div></div>
+<div><b>Suivi et évaluation d'un projet de développement</b><div class="small">Agence française de développement · 2023</div></div>
+<div><b>Évaluation des besoins en situation d'urgence</b><div class="small">Save the Children · 2023</div></div>
+<div><b>Analyse des données avec R</b><div class="small">Université de Glasgow et Université Joseph Ki-Zerbo · 2018</div></div>
+<div><b>Données ouvertes et action publique</b><div class="small">PAGOF, Burkina Faso · 2018</div></div>
+<div><b>Introduction à l'économie de l'innovation</b><div class="small">Université de Bordeaux · 2016</div></div>
+<div><b>Intégration pédagogique des TIC</b><div class="small">Université Thomas Sankara / IFOAD · 2016</div></div>
+</div>
+</div>
+<div class="side stack">
+<div class="card"><b style="font-size:18px">Profils scientifiques</b>
+<a href="https://orcid.org/0009-0003-6934-6579" target="_blank" rel="noopener">ORCID · 0009-0003-6934-6579</a>
+<a href="https://scholar.google.com/citations?user=RZYUAiQAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+<a href="https://www.researchgate.net/profile/Hay-Yoba-Talkibing" target="_blank" rel="noopener">ResearchGate</a>
+<a href="https://www.linkedin.com/in/patrickyoba84/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="card"><b style="font-size:18px">Langues et outils</b><span class="meta">Français : excellent · Anglais : bien · Arabe : notions</span><span class="meta">R, Python, Matlab, SPSS, LaTeX, ODK, Excel</span></div>
+</div>
+</div></div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section class="page" id="p-publications">
+<div class="section"><div class="wrap stack">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Recherche</span></nav>
+<p class="eyebrow">Recherche</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px)">Publications scientifiques</h1>
+<p class="lead">Articles dans des revues à comité de lecture, du plus récent au plus ancien. La liste complète et à jour figure aussi sur <a href="https://scholar.google.com/citations?user=RZYUAiQAAAAJ" target="_blank" rel="noopener">Google Scholar</a> et <a href="https://orcid.org/0009-0003-6934-6579" target="_blank" rel="noopener">ORCID</a>.</p>
+<div class="chips" id="pub-filters" role="group" aria-label="Filtrer par thème"></div>
+<div class="list" id="pub-list"></div>
+</div></div>
+</section>
+
+<!-- COURS -->
+<section class="page" id="p-cours">
+<div class="section"><div class="wrap stack">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Enseignement</span></nav>
+<p class="eyebrow">Enseignement</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px)">Cours et polycopiés</h1>
+<p class="lead">Polycopiés rédigés pour mes enseignements à l'Université de Pala. Les cours gratuits se téléchargent librement ; les cours payants se commandent par mobile money.</p>
+<div class="grid" id="course-list" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"></div>
+<div class="note">D'autres cours seront ajoutés au fil de l'année : statistique descriptive, probabilités, mesure et intégration, recherche opérationnelle. <a href="#contact">Être prévenu</a></div>
+</div></div>
+</section>
+
+<!-- FICHE COURS (générée) -->
+<section class="page" id="p-fiche"></section>
+
+<!-- MEMOIRES -->
+<section class="page" id="p-memoires">
+<div class="section"><div class="wrap stack">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Encadrement</span></nav>
+<p class="eyebrow">Encadrement</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px)">Mémoires encadrés</h1>
+<p class="lead">Mémoires de Master professionnel dirigés en ingénierie statistique de l'environnement (IUFIC / Université Thomas Sankara) et en mathématiques (ENS de N'Djamena).</p>
+<div class="list" id="mem-list"></div>
+<div class="box" style="margin-top:12px"><b style="font-size:18px">Vous cherchez un sujet ou un encadrant ?</b><p class="meta">Je propose des sujets en valeurs extrêmes et risques climatiques, copules, géostatistique, modélisation épidémiologique et analyse de données appliquée.</p><div><a class="btn" href="#contact" data-objet="Encadrement de mémoire">Me contacter</a></div></div>
+</div></div>
+</section>
+
+<!-- FORMATIONS -->
+<section class="page" id="p-formations">
+<div class="section"><div class="wrap stack">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Formations</span></nav>
+<p class="eyebrow">Services</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px)">Formations</h1>
+<p class="lead">Formations courtes pour étudiants, cadres d'administration, ONG et bureaux d'études. Chaque session est adaptée au public et aux données de l'organisation.</p>
+<div class="grid" id="form-list"></div>
+<div class="box"><b style="font-size:18px">Organiser une session</b><p class="meta">Indiquez le thème, le nombre de participants, la période et le lieu souhaités. Je vous réponds avec un programme et un devis.</p><div class="btns"><a class="btn" href="#contact" data-objet="Demande de formation">Demander un devis</a></div></div>
+</div></div>
+</section>
+
+<!-- CONSEIL -->
+<section class="page" id="p-conseil">
+<div class="section"><div class="wrap stack">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Conseil</span></nav>
+<p class="eyebrow">Services</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px)">Conseil et expertise statistique</h1>
+<p class="lead">Un appui méthodologique pour les étudiants, les chercheurs et les organisations, de la conception de l'étude à l'interprétation des résultats.</p>
+<div class="grid">
+<div class="card"><b style="font-size:18px">Accompagnement de mémoires et thèses</b><span class="meta">Problématique, choix des méthodes, traitement des données, relecture des chapitres de résultats.</span></div>
+<div class="card"><b style="font-size:18px">Analyse statistique de données</b><span class="meta">Régression, modèles linéaires généralisés, analyse des données, séries de valeurs extrêmes, avec R, Python ou SPSS.</span></div>
+<div class="card"><b style="font-size:18px">Suivi-évaluation de projets</b><span class="meta">Cadres de mesure, enquêtes, collecte mobile avec ODK, analyse et rapport, selon l'approche MEAL.</span></div>
+<div class="card"><b style="font-size:18px">Relecture scientifique</b><span class="meta">Relecture méthodologique d'articles, de rapports d'étude et de protocoles d'enquête.</span></div>
+</div>
+<h2 class="h2" style="margin-top:16px">Comment ça se passe</h2>
+<ol class="plan">
+<li><span class="n">1</span><span style="flex:1"><b>Premier échange (30 min, gratuit)</b><br><span class="meta">Vous décrivez le besoin, je vous dis si et comment je peux aider.</span></span></li>
+<li><span class="n">2</span><span style="flex:1"><b>Proposition et devis</b><br><span class="meta">Objectifs, livrables, calendrier et tarif, par écrit.</span></span></li>
+<li><span class="n">3</span><span style="flex:1"><b>Réalisation et restitution</b><br><span class="meta">Points d'étape réguliers, livrables commentés.</span></span></li>
+</ol>
+<div class="btns"><a class="btn" href="#contact" data-objet="Rendez-vous de conseil">Réserver un premier échange</a></div>
+</div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="page" id="p-contact">
+<div class="section"><div class="wrap row">
+<div class="grow stack">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Contact</span></nav>
+<p class="eyebrow">Contact</p>
+<h1 style="font-size:clamp(32px,4.5vw,44px)">Me contacter</h1>
+<p class="lead">Question sur un cours, collaboration, encadrement, formation ou rendez-vous de conseil : écrivez-moi.</p>
+<form id="contact-form" class="stack" onsubmit="return sendContact(event)">
+<div class="fields">
+<div><label for="c-nom">Nom</label><input id="c-nom" required autocomplete="name"></div>
+<div><label for="c-mail">E-mail</label><input id="c-mail" type="email" required autocomplete="email"></div>
+<div><label for="c-profil">Vous êtes</label><select id="c-profil"><option>Étudiant</option><option>Chercheur</option><option>Institution / ONG</option><option>Autre</option></select></div>
+<div><label for="c-objet">Objet</label><select id="c-objet"><option>Question sur un cours</option><option>Commande d'un polycopié</option><option>Collaboration de recherche</option><option>Encadrement de mémoire</option><option>Demande de formation</option><option>Rendez-vous de conseil</option><option>Abonnement aux nouveautés</option><option>Autre</option></select></div>
+</div>
+<div><label for="c-msg">Message</label><textarea id="c-msg" required></textarea></div>
+<div><button class="btn" type="submit">Envoyer le message</button></div>
+<p class="small">Le bouton ouvre votre messagerie avec le message prêt à envoyer. Si rien ne s'ouvre, écrivez directement à <b>talkibingfils@gmail.com</b>.</p>
+</form>
+</div>
+<div class="side stack" style="padding-top:8px">
+<div class="box"><b style="font-size:18px">Adresse professionnelle</b><span class="meta">Département de Droit, Sciences Économiques et Gestion<br>Université de Pala, Tchad</span></div>
+<div class="box"><b style="font-size:18px">Rendez-vous</b><span class="meta">Premier échange de 30 minutes gratuit, en ligne ou à Pala. Choisissez l'objet « Rendez-vous de conseil » et proposez deux créneaux.</span></div>
+<div class="box d"><b style="font-size:18px;color:#fff">Recevoir les nouveautés</b><span style="color:#C9D3CF;font-size:14.5px">Nouveaux cours, articles et formations, un message par mois au plus.</span><a class="btn sand" href="#contact" data-objet="Abonnement aux nouveautés">M'abonner</a></div>
+</div>
+</div></div>
+</section>
+
+<!-- MENTIONS -->
+<section class="page" id="p-mentions">
+<div class="section"><div class="wrap stack" style="max-width:860px">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="#accueil">Accueil</a><span>›</span><span>Mentions légales</span></nav>
+<h1 style="font-size:40px">Mentions légales et conditions</h1>
+<h2 style="font-size:22px;margin-top:12px">Éditeur</h2>
+<p class="meta">Site personnel du Dr Hay Yoba TALKIBING, Université de Pala, Tchad. Les opinions exprimées n'engagent que leur auteur.</p>
+<h2 style="font-size:22px;margin-top:12px">Données personnelles</h2>
+<p class="meta">Le site ne dépose aucun cookie publicitaire. Les messages envoyés via le formulaire servent uniquement à vous répondre et ne sont transmis à aucun tiers.</p>
+<h2 style="font-size:22px;margin-top:12px">Droits sur les contenus</h2>
+<p class="meta">Les cours gratuits sont diffusés sous licence Creative Commons BY-NC-ND 4.0 : citation obligatoire, pas d'usage commercial, pas de modification. Les articles restent soumis aux droits de leurs éditeurs ; le site renvoie vers les versions publiées.</p>
+<h2 style="font-size:22px;margin-top:12px">Conditions de vente des polycopiés</h2>
+<p class="meta">Le prix est indiqué en francs CFA sur la fiche du cours. Le paiement se fait par mobile money (Airtel Money ou Moov Money) ; le PDF est envoyé par e-mail ou WhatsApp sous 24 heures ouvrées après vérification du paiement. Le document est réservé à l'usage personnel de l'acheteur : reproduction et revente interdites.</p>
+</div></div>
+</section>
+
+</main>
+
+<footer class="dark">
+<div class="wrap">
+<div class="cols">
+<div><b style="font-family:'Space Grotesk';font-size:18px">Dr Hay Yoba TALKIBING</b><span>Département de Droit, Sciences Économiques et Gestion<br>Université de Pala, Tchad</span></div>
+<div><b>Navigation</b><a href="#cours">Cours</a><a href="#publications">Publications</a><a href="#memoires">Mémoires encadrés</a><a href="#contact">Contact</a></div>
+<div><b>Profils</b><a href="https://orcid.org/0009-0003-6934-6579" target="_blank" rel="noopener">ORCID</a><a href="https://scholar.google.com/citations?user=RZYUAiQAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.researchgate.net/profile/Hay-Yoba-Talkibing" target="_blank" rel="noopener">ResearchGate</a><a href="https://www.linkedin.com/in/patrickyoba84/" target="_blank" rel="noopener">LinkedIn</a></div>
+<div><b>Informations</b><a href="#mentions">Mentions légales</a><a href="#mentions">Conditions de vente</a></div>
+</div>
+<div class="small" style="color:#9FB0AA;border-top:1px solid #2E3F3A;padding-top:18px">© 2026 Hay Yoba TALKIBING · Cours gratuits sous licence CC BY-NC-ND 4.0</div>
+</div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<div class="lightbox" id="lightbox" onclick="this.style.display='none'"><img alt="Aperçu agrandi"></div>
+
+<script>
+var EMAIL = 'talkibingfils@gmail.com';
+var MOMO = { airtel: '[numéro Airtel Money]', moov: '[numéro Moov Money]' };
+
+var COURSES = [
+ { id:'econometrie', ref:'ECO-2026', titre:'Économétrie', sous:'Modèles de régression linéaire : théorie, tests et applications', niveau:'Licence 3 SEG', annee:'2026–2027', pages:69, taille:'0,7 Mo',
+   prix:0, pdf:'docs/2026_cours_econometrie-l3-seg.pdf', cover:'assets/cover-econometrie.jpg', apercus:['assets/eco-p1.jpg','assets/eco-p2.jpg','assets/eco-p3.jpg'],
+   resume:["Ce polycopié accompagne le cours d'économétrie de la Licence 3 Sciences Économiques et de Gestion de l'Université de Pala. Il suppose des bases en statistique descriptive, en probabilités et en statistique inférentielle.","L'objectif : savoir traduire une question économique en modèle, l'estimer sur des données et lire ses résultats avec un regard critique. La progression suit les quatre premiers chapitres du manuel de R. Bourbonnais (Dunod), avec des exemples tirés du contexte tchadien : rendement du coton dans le Mayo-Kebbi, consommation des ménages de Pala, ventes d'une quincaillerie."],
+   plan:[['Introduction à l\'économétrie','Notion de modèle, rôle de l\'économétrie, théorie de la corrélation',1],['Le modèle de régression simple','Moindres carrés ordinaires, tests de Student et de Fisher, analyse de la variance, prévision',11],['Le modèle de régression multiple','Écriture matricielle, tests sur les coefficients, variables indicatrices, test de Chow',28],['Multicolinéarité et sélection du modèle optimal','Corrélation partielle, détection et traitement, critères de choix du meilleur modèle',45]],
+   note:'Chaque chapitre se termine par des exercices corrigés. Tables de Student, Fisher et khi-deux en annexe.' },
+ { id:'programmation-lineaire', ref:'PL-2026', titre:'Programmation linéaire', sous:'Fondements, algorithmes et dualité', niveau:'Licence 3 Maths-Info', annee:'Semestre 5', pages:84, taille:'0,8 Mo',
+   prix:null, pdf:null, cover:'assets/cover-pl.jpg', apercus:['assets/pl-p6.jpg','assets/pl-p9.jpg','assets/pl-p12.jpg'],
+   resume:["Un cours complet de programmation linéaire pour la Licence 3 Mathématiques-Informatique : de la modélisation d'un problème concret jusqu'à l'algorithme dual du simplexe.","Les démonstrations sont écrites en entier, les exemples traités jusqu'au bout et chaque exercice est suivi de son corrigé. Les mêmes exemples (l'atelier, la diète) reviennent d'un chapitre à l'autre pour comparer les méthodes."],
+   plan:[['Fondements de la programmation linéaire','Définitions, hypothèses du modèle linéaire, formulation de problèmes',5],['Géométrie et résolution graphique','Convexité, polyèdres, sommets, théorème fondamental, méthode graphique',17],['Formes canonique, standard et mixte','Passage d\'une forme à l\'autre, variables d\'écart',31],['L\'algorithme du simplexe','Tableaux, méthode du grand M, méthode des deux phases, cas particuliers',null],['Dualité','Programme dual, interprétation économique, algorithme dual du simplexe',null]],
+   note:'Version de l\'enseignant : démonstrations complètes et exercices corrigés.' }
+];
+
+var PUBS = [
+ { annee:2025, titre:'Generalization of Homographic Copulas: Higher-Order Rational Families and Non-linear Extensions', auteurs:'Talkibing H. Y., Tiemtoré H., Temga D., Bagré R. G.', revue:'Afrika Statistika', ref:'20(1)', theme:'Copules' },
+ { annee:2023, titre:'Geospatial Modelling of Forest Carbon Stocks in Burkina Faso, West Africa', auteurs:'Ouoba F., Balima L. H., Talkibing H. Y., Barro D.', revue:'Advances and Applications in Statistics', ref:'89(2)', theme:'Géostatistique' },
+ { annee:2023, titre:'Sampling Geostatistical Structures in Extremal Frameworks', auteurs:'Ouoba F., Talkibing H. Y., Barro D.', revue:'Open Journal of Statistics', ref:'13(1), 46–60', theme:'Géostatistique' },
+ { annee:2020, titre:'Extinction Probability of the Stochastic Model SEIRS', auteurs:'Talkibing H. Y., Barro D., Ouoba F.', revue:'Ciência e Técnica Vitivinícola', ref:'35(2), 15–29', theme:'Épidémiologie' },
+ { annee:2019, titre:'Stochastic Approach in Epidemic Modeling Using the SEIRS', auteurs:'Talkibing H. Y., Barro D., Ouoba F.', revue:'European Journal of Pure and Applied Mathematics', ref:'12(3)', theme:'Épidémiologie' },
+ { annee:2019, titre:'Geostatistical Analysis with Copula-based Models of Madograms, Correlograms and Variograms', auteurs:'Ouoba F., Barro D., Talkibing H. Y.', revue:'European Journal of Pure and Applied Mathematics', ref:'12(3)', theme:'Copules' }
+];
+
+var MEMS = [
+ { date:'Avril 2026', titre:'Professionnalisme des enseignants et qualité de l\'enseignement des mathématiques : cas du Lycée Félix Éboué I, N\'Djamena', diplome:'Master professionnel en mathématiques et informatique', etab:'École Normale Supérieure de N\'Djamena' },
+ { date:'Avril 2026', titre:'Motivation des élèves et qualité de l\'enseignement des mathématiques : cas du Lycée de Gassi, N\'Djamena', diplome:'Master professionnel en mathématiques et informatique', etab:'École Normale Supérieure de N\'Djamena' },
+ { date:'Octobre 2025', titre:'Facteurs déclencheurs, seuils et prédiction des inondations éclair à l\'aide de l\'IA : cas de la ville de Ouagadougou', diplome:'Master professionnel en ingénierie statistique de l\'environnement', etab:'IUFIC / Université Thomas Sankara' },
+ { date:'Avril 2025', titre:'Caractérisation statistique des seuils de précipitations extrêmes et cartographie de l\'exposition aux inondations par analyse multicritère : cas du bassin versant du Mouhoun à Noukuy', diplome:'Master professionnel en ingénierie statistique de l\'environnement', etab:'IUFIC / Université Thomas Sankara' },
+ { date:'Octobre 2023', titre:'Modélisation des températures extrêmes de la ville de Bobo-Dioulasso de 1960 à 2020 : sensibilité des paramètres clés dans les modèles classiques et bayésiens', diplome:'Master professionnel en ingénierie statistique de l\'environnement', etab:'IUFIC / Université Thomas Sankara' },
+ { date:'Décembre 2022', titre:'Influence de la variabilité climatique sur la disponibilité de la ressource en eau pour la production maraîchère dans la commune de Ouagadougou', diplome:'Master professionnel en ingénierie statistique de l\'environnement', etab:'IUFIC / Université Thomas Sankara' }
+];
+
+var FORMS = [
+ { titre:'Analyse de données avec R', public:'Étudiants de Master, chercheurs, cadres', duree:'3 à 5 jours', contenu:'Importation et nettoyage des données, statistique descriptive, tests, régression, graphiques et rapports reproductibles.' },
+ { titre:'Collecte mobile et suivi-évaluation (ODK, MEAL)', public:'ONG, projets de développement, administrations', duree:'3 jours', contenu:'Conception de questionnaires ODK, plan de suivi-évaluation, indicateurs, analyse et restitution des données de terrain.' },
+ { titre:'Valeurs extrêmes et risques climatiques', public:'Services météo et hydrologiques, chercheurs, bureaux d\'études', duree:'3 jours', contenu:'Maxima annuels et dépassements de seuil (GEV, GPD), périodes de retour, non-stationnarité, cartographie du risque.' },
+ { titre:'Économétrie appliquée', public:'Étudiants SEG, analystes', duree:'2 à 4 jours', contenu:'Régression simple et multiple, tests, multicolinéarité, choix de modèle, études de cas sur données tchadiennes.' }
+];
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function prixChip(c){return c.prix===0?'<span class="chip">Gratuit</span>':'<span class="chip pay">'+(c.prix?c.prix+' FCFA':'Payant · [PRIX] FCFA')+'</span>'}
+function courseCard(c){return '<a class="course" href="#cours/'+c.id+'"><img src="'+c.cover+'" alt="Couverture : '+esc(c.titre)+'"><div class="stack" style="gap:8px;min-width:0"><div class="chips"><span class="chip">'+esc(c.niveau)+'</span>'+prixChip(c)+'</div><span class="t">'+esc(c.titre)+'</span><span class="meta">'+esc(c.sous)+'</span><span class="small">'+c.pages+' pages · '+esc(c.annee)+'</span></div></a>'}
+function pubItem(p,i){return '<div><b style="font-size:17px">'+esc(p.titre)+'</b><span class="meta">'+esc(p.auteurs)+' · <em>'+esc(p.revue)+'</em> '+esc(p.ref)+', '+p.annee+'</span><span style="display:flex;flex-wrap:wrap;gap:16px;font-size:14.5px;font-weight:600"><a href="https://scholar.google.com/scholar?q='+encodeURIComponent(p.titre)+'" target="_blank" rel="noopener">Trouver l\'article</a><a href="#" onclick="return citer('+i+')">Citer (BibTeX)</a><span class="chip">'+p.theme+'</span></span></div>'}
+
+function render(){
+ document.getElementById('home-courses').innerHTML=COURSES.map(courseCard).join('');
+ document.getElementById('course-list').innerHTML=COURSES.map(courseCard).join('');
+ document.getElementById('home-pubs').innerHTML=PUBS.slice(0,3).map(pubItem).join('');
+ drawPubs('Tous');
+ var themes=['Tous'].concat(PUBS.map(function(p){return p.theme}).filter(function(t,i,a){return a.indexOf(t)===i}));
+ document.getElementById('pub-filters').innerHTML=themes.map(function(t){return '<button class="chip" style="border:0;cursor:pointer;padding:9px 15px;font-size:14px;font-family:inherit" onclick="drawPubs(\''+t+'\')">'+t+'</button>'}).join('');
+ document.getElementById('mem-list').innerHTML=MEMS.map(function(m){return '<div><span class="small" style="color:var(--ochre);font-weight:600">'+m.date+'</span><b style="font-size:17px">'+esc(m.titre)+'</b><span class="meta">'+esc(m.diplome)+' · '+esc(m.etab)+' · Directeur de mémoire</span></div>'}).join('');
+ document.getElementById('form-list').innerHTML=FORMS.map(function(f){return '<div class="card"><b style="font-size:19px;font-family:\'Space Grotesk\'">'+esc(f.titre)+'</b><span class="meta">'+esc(f.contenu)+'</span><span class="small"><b>Public :</b> '+esc(f.public)+'<br><b>Durée :</b> '+esc(f.duree)+' · présentiel ou en ligne<br><b>Tarif :</b> sur devis</span><a class="btn ghost" href="#contact" data-objet="Demande de formation" data-msg="Formation souhaitée : '+esc(f.titre)+'" style="margin-top:auto;align-self:flex-start">Réserver</a></div>'}).join('');
+}
+function drawPubs(t){var l=PUBS.map(function(p,i){return [p,i]}).filter(function(x){return t==='Tous'||x[0].theme===t});document.getElementById('pub-list').innerHTML=l.map(function(x){return pubItem(x[0],x[1])}).join('')}
+
+function fiche(c){
+ var action;
+ if(c.prix===0){action='<a class="btn" href="'+c.pdf+'" download onclick="return checkPdf(event,this)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>Télécharger le PDF</a><a class="btn ghost" href="'+c.pdf+'" target="_blank" rel="noopener" onclick="return checkPdf(event,this)">Lire en ligne</a>';}
+ else{action='<a class="btn" href="#" onclick="document.getElementById(\'commande\').scrollIntoView({behavior:\'smooth\'});return false">Acheter ce cours</a><a class="btn ghost" href="#apercu-'+c.id+'" onclick="document.getElementById(\'apercu-'+c.id+'\').scrollIntoView({behavior:\'smooth\'});return false">Voir l\'aperçu</a>';}
+ var autres=COURSES.filter(function(x){return x.id!==c.id});
+ var h='<div class="tint section"><div class="wrap"><nav class="crumb" aria-label="Fil d\'Ariane"><a href="#accueil">Accueil</a><span>›</span><a href="#cours">Enseignement</a><span>›</span><span>'+esc(c.titre)+'</span></nav>'+
+ '<div class="row"><img src="'+c.cover+'" alt="Couverture du polycopié '+esc(c.titre)+'" style="width:280px;aspect-ratio:210/297;object-fit:cover;border-radius:8px;border:1px solid #D5DDDA;background:#fff">'+
+ '<div class="grow stack"><div class="chips"><span class="chip">'+esc(c.niveau)+'</span><span class="chip">Polycopié</span>'+prixChip(c)+'</div><h1 style="font-size:clamp(32px,4.5vw,46px)">'+esc(c.titre)+'</h1><p class="lead">'+esc(c.sous)+'</p>'+
+ '<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));max-width:620px;gap:10px">'+[['Pages',c.pages],['Chapitres',c.plan.length],['Année',c.annee],['Format','PDF · '+c.taille]].map(function(k){return '<div style="padding:12px 14px;border-radius:12px;background:#fff;border:1px solid var(--line)"><div class="small">'+k[0]+'</div><b style="font-size:17px">'+esc(k[1])+'</b></div>'}).join('')+'</div>'+
+ '<div class="btns">'+action+'</div>'+(c.prix===0?'<p class="small">Licence CC BY-NC-ND 4.0 : citation obligatoire, pas d\'usage commercial ni de modification.</p>':'')+'</div></div></div></div>'+
+ '<div class="section"><div class="wrap row"><div class="grow stack" style="gap:32px">'+
+ '<div class="stack"><h2 class="h2">Présentation</h2>'+c.resume.map(function(p){return '<p style="font-size:17px;line-height:1.7;color:var(--ink2)">'+esc(p)+'</p>'}).join('')+'</div>'+
+ '<div class="stack"><h2 class="h2">Plan du cours</h2><ol class="plan">'+c.plan.map(function(p,i){return '<li><span class="n">'+(i+1)+'</span><span style="flex:1"><b>'+esc(p[0])+'</b><br><span class="meta">'+esc(p[1])+'</span></span>'+(p[2]?'<span class="p">p. '+p[2]+'</span>':'')+'</li>'}).join('')+'</ol><p class="meta">'+esc(c.note)+'</p></div>'+
+ '<div class="stack" id="apercu-'+c.id+'"><h2 class="h2">Aperçu</h2><div class="previews">'+c.apercus.map(function(a,i){return '<img src="'+a+'" alt="Page d\'aperçu '+(i+1)+'" onclick="zoom(this.src)">'}).join('')+'</div><p class="small">Cliquez sur une page pour l\'agrandir.</p></div>'+
+ (c.prix===0?'':'<div class="box" id="commande"><b style="font-size:20px">Commander ce polycopié</b><ol style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--ink2)"><li>Envoyez '+(c.prix?c.prix:'[PRIX]')+' FCFA par Airtel Money au <b>'+MOMO.airtel+'</b> ou par Moov Money au <b>'+MOMO.moov+'</b>, avec la référence <b>'+c.id.toUpperCase().slice(0,6)+'-2026</b>.</li><li>Envoyez votre nom, votre e-mail ou WhatsApp et le numéro de transaction avec le bouton ci-dessous.</li><li>Vous recevez le PDF sous 24 heures ouvrées.</li></ol><div><a class="btn" href="#contact" data-objet="Commande d\'un polycopié" data-msg="Commande : '+esc(c.titre)+'\nNuméro de transaction : \nE-mail ou WhatsApp : ">Envoyer ma commande</a></div><p class="small">Voir les <a href="#mentions">conditions de vente</a>.</p></div>')+
+ '</div><aside class="side stack" style="align-self:flex-start">'+
+ '<div class="card"><b style="font-size:19px">Autres cours</b>'+autres.map(function(x){return '<a href="#cours/'+x.id+'" style="display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink)"><img src="'+x.cover+'" alt="" style="width:48px;height:68px;object-fit:cover;border-radius:4px;border:1px solid var(--line)"><span><b>'+esc(x.titre)+'</b><br><span class="small">'+esc(x.niveau)+'</span></span></a>'}).join('')+'</div>'+
+ '<div class="box"><b style="font-size:19px">Citer ce cours</b><p class="meta" id="cite-'+c.id+'">TALKIBING H. Y. (2026). <em>'+esc(c.titre)+' : '+esc(c.sous.charAt(0).toLowerCase()+c.sous.slice(1))+'</em>. Polycopié, '+esc(c.niveau)+', Université de Pala.</p><button class="btn ghost" style="align-self:flex-start;min-height:44px;padding:0 16px;font-size:14.5px" onclick="copyText(document.getElementById(\'cite-'+c.id+'\').innerText)">Copier la référence</button></div>'+
+ '<div class="box d"><b style="font-size:19px;color:#fff">Être prévenu des nouveaux cours</b><a class="btn sand" href="#contact" data-objet="Abonnement aux nouveautés">M\'abonner</a></div>'+
+ '<div class="small">Partager : <a href="https://wa.me/?text='+encodeURIComponent(c.titre+' — cours du Dr Hay Yoba TALKIBING : '+location.href)+'" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:?subject='+encodeURIComponent(c.titre)+'&body='+encodeURIComponent(location.href)+'">E-mail</a></div>'+
+ '</aside></div></div>';
+ document.getElementById('p-fiche').innerHTML=h;
+}
+
+function route(){
+ var h=(location.hash||'#accueil').slice(1), parts=h.split('/'), id=parts[0]||'accueil', page=id;
+ if(id==='cours'&&parts[1]){var c=COURSES.filter(function(x){return x.id===parts[1]})[0]; if(c){fiche(c);page='fiche';}}
+ if(!document.getElementById('p-'+page))page='accueil';
+ document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('on',p.id==='p-'+page)});
+ var navKey={fiche:'cours'}[page]||page;
+ document.querySelectorAll('nav.menu a').forEach(function(a){a.classList.toggle('on',a.dataset.p===navKey&&!a.classList.contains('cta'))});
+ document.querySelector('nav.menu').classList.remove('open');
+ window.scrollTo(0,0);
+ document.title=(page==='accueil'?'':(document.querySelector('#p-'+page+' h1')||{}).textContent+' — ')+'Dr Hay Yoba TALKIBING';
+}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-objet]');if(!a)return;setTimeout(function(){var s=document.getElementById('c-objet');s.value=a.dataset.objet;if(a.dataset.msg)document.getElementById('c-msg').value=a.dataset.msg;},50)});
+function sendContact(e){e.preventDefault();var g=function(i){return document.getElementById(i).value};var body='Nom : '+g('c-nom')+'\nE-mail : '+g('c-mail')+'\nProfil : '+g('c-profil')+'\n\n'+g('c-msg');location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('[Site] '+g('c-objet'))+'&body='+encodeURIComponent(body);toast('Votre messagerie s\'ouvre avec le message prêt à envoyer.');return false}
+function toast(t){var el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(window._tt);window._tt=setTimeout(function(){el.style.display='none'},4000)}
+function copyText(t){try{navigator.clipboard.writeText(t);toast('Référence copiée.')}catch(err){toast(t)}}
+function citer(i){var p=PUBS[i];var key=p.auteurs.split(' ')[0].replace(/[^A-Za-z]/g,'').toLowerCase()+p.annee;var b='@article{'+key+',\n  author = {'+p.auteurs.replace(/, (?=[A-Z][a-zé]+ )/g,' and ')+'},\n  title = {'+p.titre+'},\n  journal = {'+p.revue+'},\n  year = {'+p.annee+'},\n  note = {'+p.ref+'}\n}';copyText(b);return false}
+function zoom(src){var l=document.getElementById('lightbox');l.querySelector('img').src=src;l.style.display='flex'}
+function checkPdf(e,a){if(a.dataset.ok)return true;e.preventDefault();fetch(a.getAttribute('href'),{method:'HEAD'}).then(function(r){if(r.ok){a.dataset.ok=1;a.click()}else toast('Le PDF sera disponible sur la version en ligne du site.')}).catch(function(){toast('Le PDF sera disponible sur la version en ligne du site.')});return false}
+window.addEventListener('hashchange',route);
+render();route();
+</script>
+</body>
+</html>
