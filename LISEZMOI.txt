@@ -1,13 +1,8 @@
-Site du Dr Hay Yoba TALKIBING — mise en ligne gratuite sur GitHub Pages
+Ajout du cours de Probabilités (L2 Maths, S3) sur talkibing.github.io
 
-1. Créez un compte gratuit sur https://github.com avec le nom d'utilisateur « talkibing ».
-2. Créez un dépôt public nommé exactement : talkibing.github.io
-3. Dans ce dépôt, cliquez sur « Add file » puis « Upload files ».
-   Glissez-y TOUT le contenu de ce dossier (index.html, le dossier assets et le dossier docs),
-   puis cliquez sur « Commit changes ».
-4. Dans « Settings » > « Pages », choisissez « Deploy from a branch », branche « main », dossier « / (root) ».
-5. Après une à deux minutes, le site est en ligne à l'adresse : https://talkibing.github.io
-
-À compléter avant l'ouverture au public (dans index.html, en haut du script) :
-- MOMO : vos numéros Airtel Money et Moov Money ;
-- prix du cours de Programmation linéaire (champ « prix: null » → par exemple « prix: 2000 »).
+1. Ouvrez https://github.com/talkibing/talkibing.github.io
+2. Cliquez sur « Add file » puis « Upload files ».
+3. Glissez-y les 10 fichiers de ce dossier (index.html et les 9 PDF).
+   index.html remplace l'ancien : c'est normal.
+4. Cliquez sur « Commit changes ».
+5. Après une à deux minutes, le cours apparaît sur https://talkibing.github.io/#cours/probabilites
