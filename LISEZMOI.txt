@@ -1,8 +1,9 @@
-Ajout du cours de Probabilités (L2 Maths, S3) sur talkibing.github.io
+Ajout du cours de Statistique inférentielle (L2 MP, S4) sur talkibing.github.io
 
 1. Ouvrez https://github.com/talkibing/talkibing.github.io
 2. Cliquez sur « Add file » puis « Upload files ».
-3. Glissez-y les 10 fichiers de ce dossier (index.html et les 9 PDF).
-   index.html remplace l'ancien : c'est normal.
+3. Glissez-y les 8 fichiers de ce dossier (index.html et les 7 PDF).
+   index.html remplace l'ancien : c'est normal (il contient déjà les cours précédents).
 4. Cliquez sur « Commit changes ».
-5. Après une à deux minutes, le cours apparaît sur https://talkibing.github.io/#cours/probabilites
+5. Après une à deux minutes, le cours apparaît sur
+   https://talkibing.github.io/#cours/statistique-inferentielle
