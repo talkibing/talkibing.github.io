@@ -1,9 +1,7 @@
-Ajout du cours de Statistique inférentielle (L2 MP, S4) sur talkibing.github.io
+Mise à jour du site talkibing.github.io : cours de Statistique descriptive (L1 Maths)
 
-1. Ouvrez https://github.com/talkibing/talkibing.github.io
-2. Cliquez sur « Add file » puis « Upload files ».
-3. Glissez-y les 8 fichiers de ce dossier (index.html et les 7 PDF).
-   index.html remplace l'ancien : c'est normal (il contient déjà les cours précédents).
-4. Cliquez sur « Commit changes ».
-5. Après une à deux minutes, le cours apparaît sur
-   https://talkibing.github.io/#cours/statistique-inferentielle
+1. Ouvrir le dépôt talkibing.github.io sur GitHub.
+2. Add file > Upload files : glisser les 10 fichiers ci-dessous (index.html + 9 PDF).
+3. Cliquer sur « Commit changes ». Le nouvel index.html remplace l'ancien.
+
+Le cours sera visible à l'adresse : talkibing.github.io/#cours/statistique-descriptive
