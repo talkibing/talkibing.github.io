@@ -1,7 +1,10 @@
-Mise à jour du site talkibing.github.io : fiches de TD de Programmation linéaire (L3 MI)
+Mise à jour du site talkibing.github.io : biographie révisée (Site_Talkibing8)
+
+Contenu : index.html (biographie qui commence par « Né le 10 octobre 1984 à Kélo… »)
++ les 10 PDF des fiches de TD de Programmation linéaire (L3 MI), inchangés.
 
 1. Ouvrir le dépôt talkibing.github.io sur GitHub.
 2. Add file > Upload files : glisser les 11 fichiers (index.html + 10 PDF).
 3. Cliquer sur « Commit changes ». Le nouvel index.html remplace l'ancien.
 
-Les TD apparaissent sur : talkibing.github.io/#cours/programmation-lineaire
+La biographie apparaît sur : talkibing.github.io/#biographie
