@@ -1,10 +1,18 @@
-Mise à jour du site talkibing.github.io : biographie révisée (Site_Talkibing8)
+Mise à jour du site talkibing.github.io (Site_Talkibing9, 18 décembre 2026)
 
-Contenu : index.html (biographie qui commence par « Né le 10 octobre 1984 à Kélo… »)
-+ les 10 PDF des fiches de TD de Programmation linéaire (L3 MI), inchangés.
+Contenu :
+- index.html : compteurs de l'accueil recalculés automatiquement (11 publications et prépublications, 6 cours, 6 mémoires + 1 en cours) ;
+  publications : ajout de 2 prépublications (arXiv 2022, ARFIMA 2026) ;
+  encadrement : ajout du mémoire en cours de KADEBA Yannick Aurélien ;
+  Statistique descriptive : nouvelle version synthèse (86 pages, plan et aperçus mis à jour) ;
+  Statistique inférentielle : nouvelle version (53 pages, plan et aperçus mis à jour) ;
+  nouveau cours Analyse V (Licence 3 Maths, 74 pages).
+- 2026_cours_statistique-descriptive-l1-maths.pdf (remplace l'ancien)
+- 2026_cours_statistique-inferentielle-l2-maths.pdf (remplace l'ancien)
+- 2026_cours_analyse-v-l3-maths.pdf (nouveau)
+
+Les fiches de TD déjà en ligne ne changent pas : ne pas les supprimer.
 
 1. Ouvrir le dépôt talkibing.github.io sur GitHub.
-2. Add file > Upload files : glisser les 11 fichiers (index.html + 10 PDF).
-3. Cliquer sur « Commit changes ». Le nouvel index.html remplace l'ancien.
-
-La biographie apparaît sur : talkibing.github.io/#biographie
+2. Add file > Upload files : glisser les 4 fichiers (index.html + 3 PDF).
+3. Cliquer sur « Commit changes ». Les fichiers de même nom sont remplacés.
